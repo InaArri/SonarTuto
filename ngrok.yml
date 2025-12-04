@@ -1,0 +1,7 @@
+version: "2"
+authtoken: ${NGROK_AUTHTOKEN}
+tunnels:
+  sonarqube:
+    addr: sonarqube:9000
+    proto: http
+    inspect: true
